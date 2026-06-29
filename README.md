@@ -1,10 +1,5 @@
 # Tech Pulse INPT — Full-Stack · IA · Docker
 
-**Idée, coaching technique et supervision :** Mr. Yann BENMAISSA  
-**Conception et développement :** Hibat Allah EL AMRANI, Khadija OUMHEND & Khadija OUANOUR
-
-> *« Quel est le **X** le plus populaire dans le domaine **Y**, dans le pays **Z** ? »*
-
 Plateforme d'intelligence open-source multi-sources : un **score composite transparent**
 (0.35·adoption + 0.25·activité + 0.25·croissance + 0.15·communauté) calculé pour
 15 technologies dans 5 domaines, avec dimension géographique (24 pays), prévision
